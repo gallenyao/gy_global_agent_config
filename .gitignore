@@ -1,0 +1,4 @@
+/.backups/
+/.sync-state.json
+/.sync.lock
+.DS_Store
